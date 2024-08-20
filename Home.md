@@ -1,0 +1,1 @@
+So yeah EBB hacking huh. I'll make more pages as I go along
